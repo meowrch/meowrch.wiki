@@ -48,6 +48,8 @@ button2
     xte "sleep 3" "keydown Alt_R" "keydown F2" "keyup Alt_R" "keyup F2"
 ```
 
+Для получения более подробной информации и примеров можно обратиться к официальному репозиторию sxhkd [здесь](https://github.com/baskerville/sxhkd), или документации, представленной на [Arch Wiki](https://wiki.archlinux.org/title/Sxhkd_(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)).
+
 # Meowrch Binds
 <table align="center">
 	<tr>
