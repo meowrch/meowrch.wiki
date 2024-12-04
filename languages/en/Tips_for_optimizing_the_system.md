@@ -173,21 +173,21 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 >
 > Impact on safety
 >    Disabling safety mechanisms:
->        Parameters such as nowatchdog and split_lock_detect=off can reduce the level of protection against hangs and conflicts, which could potentially be used by attackers to attack the system.
->       For example, disabling watchdog can allow a system to hang without automatically rebooting, allowing attackers to gain access to the system.
+>        Parameters such as nowatchdog and `split_lock_detect=off` can reduce the level of protection against hangs and conflicts, which could potentially be used by attackers to attack the system.
+>       For example, disabling `watchdog` can allow a system to hang without automatically rebooting, allowing attackers to gain access to the system.
 >    Ignoring certain checks:
->        The module.sig_unenforce parameter disables kernel module signature checking, which allows unsigned modules to be loaded. This can be risky, as unsigned modules may contain malicious code.
+>        The `module.sig_unenforce` parameter disables kernel module signature checking, which allows unsigned modules to be loaded. This can be risky, as unsigned modules may contain malicious code.
 >
 >    Simplifying access to the system:
->        Disabling parameters such as rcupdate.rcu_expedited=1 can result in less efficient processing in multi-threaded environments, which can also be used for attack.
+>        Disabling parameters such as `rcupdate.rcu_expedited=1` can result in less efficient processing in multi-threaded environments, which can also be used for attack.
 >
 >Impact on productivity
 >   Optimization of system performance:
->        Parameters such as pcie_aspm=force and page_alloc.shuffle=1 can improve system performance and power management, which is especially important for mobile devices.
+>        Parameters such as `pcie_aspm=force` and `page_alloc.shuffle=1` can improve system performance and power management, which is especially important for mobile devices.
 >    Improved stability:
->        Settings like tsc=reliable help provide more accurate time synchronization on multi-core systems, which can improve application stability.
+>        Settings like `tsc=reliable` help provide more accurate time synchronization on multi-core systems, which can improve application stability.
 > Process Management:
->        Disabling process migration with migrations=off can improve performance in some scenarios, but can also lead to worse load balancing between cores
+>        Disabling process migration with `migrations=off` can improve performance in some scenarios, but can also lead to worse load balancing between cores
 
 # You want more?
 I suggest you visit [this repo](https://github.com/ventureoo/ARU). 
