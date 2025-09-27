@@ -1,7 +1,2 @@
 # Welcome to the Wiki.
-
-Meowrch is an Arch-based distribution sharpened to maximize performance, ergonomics, and beauty.
-
-🇬🇧 Click your language at the right.
-
-🇷🇺 Нажмите на ваш язык справа
+The current documentation for Meowrch is now available at https://meowrch.github.io.
